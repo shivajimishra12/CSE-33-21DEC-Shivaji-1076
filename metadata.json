@@ -1,0 +1,6 @@
+{
+  "name": "Student Record Management API",
+  "description": "Interactive REST API lab companion, simulated studentDB tester, copy-ready Node/Express/Mongoose code, setup guide, viva Q&A bank, and 20-mark practical checklist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

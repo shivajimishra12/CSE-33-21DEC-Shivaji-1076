@@ -1,0 +1,14 @@
+{
+  "name": "student-record-management-api",
+  "version": "1.0.0",
+  "description": "Student Record Management REST API using Node.js, Express, MongoDB, and Mongoose",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mongoose": "^8.10.0"
+  }
+}
